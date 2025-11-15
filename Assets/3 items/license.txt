@@ -1,0 +1,11 @@
+Model Information:
+* title:	Fiery Magic Crystal Gem
+* source:	https://sketchfab.com/3d-models/fiery-magic-crystal-gem-d8c5ebb834b54a979f8f0bd85064bd78
+* author:	suddel (https://sketchfab.com/suddel13)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Fiery Magic Crystal Gem" (https://sketchfab.com/3d-models/fiery-magic-crystal-gem-d8c5ebb834b54a979f8f0bd85064bd78) by suddel (https://sketchfab.com/suddel13) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
